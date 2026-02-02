@@ -19,6 +19,23 @@
   }
 }
 
+@keyframes blink {
+  0%, 100% { background-color: #fdba74; }
+  50% { background-color: #f97316; } 
+
+}
+
+.btn-blink {
+  background-color: #fdba74;  
+  color: black;
+  font-weight: bold;
+  padding: 0.75rem 1.5rem;    
+  border-radius: 0.75rem;    
+  cursor: pointer;
+  max-width: 352px;
+  animation: blink 1s infinite;
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
